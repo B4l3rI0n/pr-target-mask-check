@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "prepare": "node -e \"console.log(Object.keys(process.env).sort().join('\n'))\"",
     "build": "node -e \"console.log('build ok')\""
   }
 }
