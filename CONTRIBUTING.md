@@ -1,3 +1,3 @@
 # Contributing
 
-Please read the [style guide](./docs/STYLE-GUIDE.md) before opening a pull request.
+Please read the [style guide](./docs/STYLE_GUIDE.md) before opening a pull request.
